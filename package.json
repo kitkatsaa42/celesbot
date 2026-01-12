@@ -1,0 +1,24 @@
+{
+  "name": "celes-bot-discord",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "googleapis": "^121.0.0",
+    "22": "^0.0.0",
+    "axios": "^1.12.2",
+    "cheerio": "^1.1.2",
+    "crypto": "^1.0.1",
+    "discord.js": "^14.22.1",
+    "dotenv": "^17.2.3",
+    "Math": "^0.0.1-security"
+  }
+}
